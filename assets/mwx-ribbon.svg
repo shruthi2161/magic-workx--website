@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Abstract violet glass ribbon sculpture">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#382443"/><stop offset="1" stop-color="#100d17"/></radialGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".94"/><stop offset=".18" stop-color="#d9b8ff" stop-opacity=".5"/><stop offset=".42" stop-color="#8e43d8" stop-opacity=".18"/><stop offset=".67" stop-color="#f7eaff" stop-opacity=".86"/><stop offset="1" stop-color="#a46de2" stop-opacity=".38"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity=".2"/><stop offset=".5" stop-color="#f6dfff"/><stop offset="1" stop-color="#bd8bff" stop-opacity=".25"/></linearGradient>
+ <radialGradient id="orb"><stop stop-color="#fff"/><stop offset=".7" stop-color="#e7d9ee"/><stop offset="1" stop-color="#b7a4c2"/></radialGradient>
+ <linearGradient id="ped" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f4eaf5"/><stop offset="1" stop-color="#82718b"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="760" fill="url(#bg)"/>
+<circle cx="790" cy="320" r="265" fill="none" stroke="#e7c5ff" stroke-width="3" opacity=".8"/>
+<circle cx="790" cy="320" r="265" fill="none" stroke="#c17aff" stroke-width="15" opacity=".25" filter="url(#glow)"/>
+<ellipse cx="590" cy="650" rx="470" ry="42" fill="#c18be9" opacity=".22" filter="url(#shadow)"/>
+<path d="M130 555 Q350 480 520 575 L520 620 Q330 570 130 630Z" fill="#8e7a9a" opacity=".9"/>
+<path d="M180 590 L960 590 L960 665 Q570 700 180 665Z" fill="url(#ped)"/>
+<ellipse cx="570" cy="590" rx="390" ry="28" fill="#fff" opacity=".45"/>
+<circle cx="1010" cy="590" r="83" fill="url(#orb)"/>
+<path d="M175 390 C130 145 390 80 565 235 C690 345 790 510 920 430 C1080 330 950 180 820 250 C650 340 490 570 300 475 C170 410 230 260 390 300 C570 345 700 530 860 505" fill="none" stroke="#a85de7" stroke-width="88" opacity=".24" filter="url(#glow)"/>
+<path d="M175 390 C130 145 390 80 565 235 C690 345 790 510 920 430 C1080 330 950 180 820 250 C650 340 490 570 300 475 C170 410 230 260 390 300 C570 345 700 530 860 505" fill="none" stroke="url(#glass)" stroke-width="64" stroke-linecap="round"/>
+<path d="M175 390 C130 145 390 80 565 235 C690 345 790 510 920 430 C1080 330 950 180 820 250 C650 340 490 570 300 475 C170 410 230 260 390 300 C570 345 700 530 860 505" fill="none" stroke="url(#edge)" stroke-width="4" stroke-linecap="round"/>
+<path d="M175 390 C130 145 390 80 565 235 C690 345 790 510 920 430 C1080 330 950 180 820 250 C650 340 490 570 300 475 C170 410 230 260 390 300 C570 345 700 530 860 505" fill="none" stroke="#fff" stroke-width="2" opacity=".8" stroke-linecap="round" stroke-dasharray="210 180 320 250"/>
+<path d="M200 390 C165 185 390 120 555 260" fill="none" stroke="#fff" stroke-width="8" opacity=".55" stroke-linecap="round"/>
+<rect width="1200" height="760" fill="url(#bg)" opacity=".08"/>
+</svg>
