@@ -38,6 +38,26 @@
  .links .pill{align-self:flex-start;margin-top:8px}
 }
 @media(prefers-reduced-motion:reduce){.hero-art .hero-graphic,.about-art .hero-graphic{animation:none!important}.reveal{opacity:1;transform:none;transition:none}}
+
+/* User-facing interactions */
+.interaction-panel{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:22px;background:#100d16b8;backdrop-filter:blur(8px)}
+.interaction-panel.open{display:flex}
+.interaction-dialog{width:min(520px,100%);background:var(--paper);padding:34px;position:relative;box-shadow:0 25px 80px #0005;animation:dialogIn .25s ease-out}
+@keyframes dialogIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.dialog-close{position:absolute;right:14px;top:12px;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:transparent;font-size:22px;cursor:pointer}
+.interaction-dialog .kicker{margin-bottom:14px}.interaction-dialog h3{font:500 34px/1.1 'Playfair Display',serif;margin:0 36px 14px 0}.interaction-dialog p{font-size:14px;line-height:1.8;color:#6e6a66}
+.interaction-dialog .btn{margin-top:14px}
+.work,.service{cursor:pointer}
+.work:focus-visible,.service:focus-visible{outline:2px solid var(--pink);outline-offset:5px}
+.contact-form{max-width:650px;margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.contact-form label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#bcb4bc;display:flex;flex-direction:column;gap:8px}
+.contact-form input,.contact-form textarea,.contact-form select{width:100%;border:1px solid #55515a;background:#242228;color:#fff;padding:14px;font:inherit;font-size:13px;border-radius:0;outline:none}
+.contact-form input:focus,.contact-form textarea:focus,.contact-form select:focus{border-color:#d8b4d4}
+.contact-form textarea{min-height:100px;resize:vertical}.contact-form .wide{grid-column:1/-1}
+.contact-form button{border:0;cursor:pointer;justify-self:start}
+.form-hint{font-size:11px!important;color:#c7bdc8!important;margin-top:8px}
+@media(max-width:600px){.interaction-dialog{padding:28px 22px}.contact-form{grid-template-columns:1fr}.contact-form .wide{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){.interaction-dialog{animation:none}}
 </style></head><body>
 <header class="header"><nav class="nav wrap"><a class="brand" href="#home" aria-label="Magic Workx home"><span class="mark"><i>M</i><b>W</b></span><span><strong>magicworkx</strong><small>CREATIVE COMPANY</small></span></a><button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-links"><span></span><span></span></button><div class="links" id="site-links"><a href="#services">Services</a><a href="#work">Our Work</a><a href="#about">About</a><a class="pill" href="#contact">Let's Talk ↗</a></div></nav></header>
 <main id="home"><section class="hero wrap"><div class="hero-grid"><div><div class="eyebrow">Independent creative company · Srikakulam, India</div><h1>Make ideas<br>feel like <em>magic.</em></h1><p class="lead">We bring brands to life through thoughtful design, meaningful content and digital experiences with a little more personality.</p><a class="btn" href="#work">Explore our world <span>↗</span></a><div class="hero-note">BRAND · DESIGN · CONTENT · DIGITAL</div></div><div class="hero-art"><img class="hero-graphic" src="./assets/mwx-ribbon.svg?v=2" alt="Abstract lavender glass ribbon sculpture" loading="eager" fetchpriority="high"><span class="art-tag">A different point of view / 001</span></div></div></section>
@@ -45,8 +65,8 @@
 <section class="section work-section" id="work"><div class="wrap"><div class="work-head"><div><div class="kicker">Selected creative directions</div><h2>Good work gets<br><em>remembered.</em></h2></div><p>A glimpse into the visual worlds and ideas we love to create.</p></div><div class="works"><article class="work"><div class="work-visual"><span class="work-label">01 / FORM & SPACE</span></div><small>WEB DESIGN · CONCEPT</small><h3>Room to breathe.</h3><p>A digital home with a clear point of view.</p></article><article class="work"><div class="work-visual"><span class="work-label">02 / GOOD THINGS</span></div><small>CAMPAIGN · CONCEPT</small><h3>Good things brewing.</h3><p>A little more feeling in every scroll.</p></article><article class="work"><div class="work-visual"><span class="work-label">03 / LESS, BETTER</span></div><small>BRANDING · CONCEPT</small><h3>Less, but better.</h3><p>A calm, confident visual identity.</p></article></div><p class="note">* These are concept visuals created to demonstrate creative direction, not commissioned client projects.</p></div></section>
 <section class="section about-section" id="about"><div class="wrap about"><div class="about-art"><svg class="hero-graphic" viewBox="0 0 1200 800" role="img" aria-label="Abstract translucent lavender glass ribbon sculpture" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg" cx="52%" cy="46%" r="75%"><stop stop-color="#49314f"/><stop offset=".58" stop-color="#211927"/><stop offset="1" stop-color="#100e16"/></radialGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".9"/><stop offset=".18" stop-color="#d9baff" stop-opacity=".24"/><stop offset=".42" stop-color="#fff" stop-opacity=".86"/><stop offset=".63" stop-color="#a66be5" stop-opacity=".34"/><stop offset=".82" stop-color="#f8eaff" stop-opacity=".9"/><stop offset="1" stop-color="#9c6ed1" stop-opacity=".25"/></linearGradient><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity=".05"/><stop offset=".45" stop-color="#f9eaff"/><stop offset=".7" stop-color="#bd8cff"/><stop offset="1" stop-color="#fff" stop-opacity=".25"/></linearGradient><linearGradient id="plinth" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f1e6f3"/><stop offset=".45" stop-color="#b8a6bd"/><stop offset="1" stop-color="#625467"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="13"/></filter><filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter></defs><rect width="1200" height="800" fill="url(#bg)"/><circle cx="825" cy="340" r="280" fill="none" stroke="#e9caff" stroke-width="3" opacity=".75"/><circle cx="825" cy="340" r="280" fill="none" stroke="#c68aff" stroke-width="12" opacity=".25" filter="url(#glow)"/><ellipse cx="580" cy="710" rx="460" ry="42" fill="#c48be8" opacity=".24" filter="url(#shadow)"/><path d="M80 655 L245 510 L460 625 L345 690 L105 700Z" fill="#74627c" opacity=".85"/><path d="M80 655 L245 510 L460 625" fill="none" stroke="#d9c5e1" stroke-width="4" opacity=".4"/><rect x="235" y="660" width="690" height="92" rx="12" fill="url(#plinth)"/><path d="M235 675 Q580 650 925 675" fill="none" stroke="#fff" stroke-width="6" opacity=".7"/><circle cx="1010" cy="650" r="82" fill="#e8dfea"/><circle cx="985" cy="620" r="22" fill="#fff" opacity=".22"/><path d="M145 250 C245 25 430 100 560 300 C685 495 820 615 940 470 C1085 295 925 180 790 260 C635 350 560 590 350 520 C175 462 80 330 145 250" fill="none" stroke="#a96ee6" stroke-width="68" opacity=".22" filter="url(#glow)"/><path d="M145 250 C245 25 430 100 560 300 C685 495 820 615 940 470 C1085 295 925 180 790 260 C635 350 560 590 350 520 C175 462 80 330 145 250" fill="none" stroke="url(#glass)" stroke-width="54" stroke-linecap="round"/><path d="M145 250 C245 25 430 100 560 300 C685 495 820 615 940 470 C1085 295 925 180 790 260 C635 350 560 590 350 520 C175 462 80 330 145 250" fill="none" stroke="url(#edge)" stroke-width="5" opacity=".95"/><path d="M75 410 C260 650 405 270 610 250 C790 230 830 540 1005 460" fill="none" stroke="url(#glass)" stroke-width="24" stroke-linecap="round" opacity=".86"/><path d="M75 410 C260 650 405 270 610 250 C790 230 830 540 1005 460" fill="none" stroke="#fff" stroke-width="3" opacity=".72"/><path d="M240 170 C390 220 490 430 650 520 C790 600 920 560 1015 440" fill="none" stroke="#fff" stroke-width="3" opacity=".62"/><path d="M0 770 H1200" stroke="#d5b5ed" stroke-width="2" opacity=".2"/></svg></div><div><div class="kicker">About Magic Workx</div><h2>Make it matter.<br><em>Make it memorable.</em></h2><p>Magic Workx is a creative company bringing ideas to life through thoughtful design, compelling content and digital experiences. We believe good work starts with curiosity, grows through collaboration and leaves a lasting impression.</p><div class="about-stat"><div><b>01</b><span>Creative thinking</span></div><div><b>∞</b><span>Possibilities</span></div><div><b>100%</b><span>Heart in the work</span></div></div></div></div></section>
 <section class="section process-section"><div class="wrap"><div class="kicker">Our process</div><h2>From first thought<br>to <em>final form.</em></h2><div class="steps"><article class="step"><span>01 / DISCOVER</span><h3>Listen first.</h3><p>Understand the idea, audience and goal.</p></article><article class="step"><span>02 / STRATEGIZE</span><h3>Find the spark.</h3><p>Shape a clear direction and creative approach.</p></article><article class="step"><span>03 / CREATE</span><h3>Make it real.</h3><p>Design, build, test and refine every detail.</p></article><article class="step"><span>04 / DELIVER</span><h3>Send it out.</h3><p>Bring the finished work into the world.</p></article></div></div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="kicker">Have an idea?</div><h2>Let's make<br><em>something matter.</em></h2><p>Have a brand, project or idea in mind? We'd love to hear about it.</p><a class="btn" href="https://wa.me/917093432005" target="_blank" rel="noopener">Start a conversation ↗</a></div></section></main>
-<footer class="footer"><div class="wrap foot"><span class="footbrand">magicwork<span>x</span> · CREATIVE COMPANY</span><span>© 2026 MAGIC WORKX. ALL RIGHTS RESERVED.</span><div class="footlinks"><a href="#services">Services</a><a href="#work">Our work</a><a href="#about">About</a><a href="mailto:magicworkxofficial@gmail.com">Email ↗</a></div></div></footer>
+<section class="contact" id="contact"><div class="wrap"><div class="kicker">Have an idea?</div><h2>Let's make<br><em>something matter.</em></h2><p>Have a brand, project or idea in mind? We'd love to hear about it.</p><a class="btn" href="#contact-form">Start a conversation ↗</a><form class="contact-form" id="contact-form"><label>Name<input name="name" autocomplete="name" required placeholder="Your name"></label><label>Email<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label><label class="wide">What are you interested in?<select name="interest" required><option value="">Choose a service</option><option>Digital Marketing</option><option>Design & Branding</option><option>Websites & Technology</option><option>Career Development</option><option>Staffing for Companies</option><option>Surprise Events & Gifts</option><option>Something else</option></select></label><label class="wide">Tell us about your idea<textarea name="message" required placeholder="A few details about your project..."></textarea></label><button class="btn" type="submit">Continue to WhatsApp ↗</button><p class="form-hint wide" aria-live="polite">Your details will be placed in a WhatsApp message for you to review and send.</p></form></div></section></main>
+<footer class="footer"><div class="wrap foot"><span class="footbrand">magicwork<span>x</span> · CREATIVE COMPANY</span><span>© 2026 MAGIC WORKX. ALL RIGHTS RESERVED.</span><div class="footlinks"><a href="#services">Services</a><a href="#work">Our work</a><a href="#about">About</a><a href="mailto:magicworkxofficial@gmail.com">Email ↗</a></div></div></footer>\n<div class="interaction-panel" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="interaction-title"><div class="interaction-dialog"><button class="dialog-close" type="button" aria-label="Close details">×</button><div class="kicker" data-dialog-category>MAGIC WORKX</div><h3 id="interaction-title" data-dialog-title>Creative idea</h3><p data-dialog-text></p><a class="btn" href="https://wa.me/917093432005" target="_blank" rel="noopener">Let’s discuss ↗</a></div></div>
 <script>
 (()=> {
  const menu=document.querySelector('.menu-btn');
@@ -91,13 +111,37 @@
    });
    art.addEventListener('pointerleave',()=>{graphic.style.animationPlayState='running';graphic.style.transform='';});
  }
+ const panel=document.querySelector('.interaction-panel');
+ const dialogTitle=panel?.querySelector('[data-dialog-title]');
+ const dialogText=panel?.querySelector('[data-dialog-text]');
+ const closeDialog=()=>{panel?.classList.remove('open');panel?.setAttribute('aria-hidden','true');document.body.style.overflow='';};
+ const openDialog=card=>{
+   if(!panel)return;
+   const title=card.querySelector('h3')?.textContent||'Let’s create something';
+   const description=card.querySelector('p')?.textContent||'Tell us what you have in mind.';
+   const category=card.querySelector('small')?.textContent||card.querySelector('span')?.textContent||'MAGIC WORKX';
+   dialogTitle.textContent=title;dialogText.textContent=description+' We would love to explore this with you. Choose “Let’s discuss” to share your idea with our team.';
+   panel.querySelector('[data-dialog-category]').textContent=category;
+   panel.classList.add('open');panel.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+   panel.querySelector('.dialog-close').focus();
+ };
  document.querySelectorAll('.work,.service').forEach(card=>{
-   card.setAttribute('tabindex','0');
-   card.setAttribute('role','link');
-   card.setAttribute('aria-label',card.querySelector('h3')?.textContent+' — discuss this with Magic Workx');
-   const go=()=>document.querySelector('#contact')?.scrollIntoView({behavior:'smooth'});
-   card.addEventListener('click',go);
-   card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});
+   card.setAttribute('tabindex','0');card.setAttribute('role','button');
+   card.setAttribute('aria-label','More about '+(card.querySelector('h3')?.textContent||'this service'));
+   card.addEventListener('click',()=>openDialog(card));
+   card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDialog(card);}});
+ });
+ panel?.querySelector('.dialog-close')?.addEventListener('click',closeDialog);
+ panel?.addEventListener('click',e=>{if(e.target===panel)closeDialog();});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDialog();});
+ const form=document.querySelector('.contact-form');
+ form?.addEventListener('submit',e=>{
+   e.preventDefault();
+   if(!form.reportValidity())return;
+   const data=new FormData(form);
+   const message=['Hello Magic Workx!','Name: '+data.get('name'),'Email: '+data.get('email'),'Interested in: '+data.get('interest'),'Project details: '+data.get('message')].join('\\n');
+   window.open('https://wa.me/917093432005?text='+encodeURIComponent(message),'_blank','noopener');
+   const hint=form.querySelector('.form-hint');if(hint)hint.textContent='Your message is ready in WhatsApp. Please press Send there.';
  });
 })();
 </script></body></html>
